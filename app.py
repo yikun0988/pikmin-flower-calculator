@@ -408,7 +408,7 @@ class PikminCalculatorApp:
             page_icon="🌱",
             layout="centered",
         )
-        st.title("🌱 皮克敏種花計算器")
+        st.title("🌱 Pikmin Bloom 種花計算器")
         st.caption("依據現有資源、探險水果均值與丟棄皮克敏數量，計算最佳種花目標與耗時（重新整理即清空紀錄）。")
         UsageGuideView.render()
 
