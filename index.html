@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>皮克敏種花計算器</title>
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/@stlite/mountable/build/stlite.css"
+  />
+  <style>
+    .loading-screen {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: #444;
+      text-align: center;
+      padding: 0 20px;
+    }
+  </style>
+</head>
+<body>
+  <div id="root">
+    <div class="loading-screen">
+      <h3>🌱 正在載入皮克敏種花計算器...</h3>
+      <p>首次開啟會初始化瀏覽器端 Python 環境，約需 5～10 秒，請稍候。</p>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@stlite/mountable/build/stlite.js"></script>
+  <script>
+    // 透過外部 URL 載入 app.py，保持 Python 原始碼獨立可測試，避免 HTML 字串跳脫風險
+    stlite.mount(
+      {
+        requirements: [],
+        entrypoint: "app.py",
+        files: {
+          "app.py": {
+            url: "./app.py",
+          },
+        },
+      },
+      document.getElementById("root")
+    );
+  </script>
+</body>
+</html>
