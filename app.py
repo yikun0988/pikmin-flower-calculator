@@ -404,7 +404,7 @@ class PikminCalculatorApp:
 
     def run(self) -> None:
         st.set_page_config(
-            page_title="皮克敏種花計算器",
+            page_title="Pikmin Bloom 種花計算器",
             page_icon="🌱",
             layout="centered",
         )
